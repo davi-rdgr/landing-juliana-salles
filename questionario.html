@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Questionário inicial — Juliana Coelho Salles</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Questionário inicial para começar a psicoterapia com a psicóloga Juliana Coelho Salles.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12698A}a:hover{color:#0E4F68}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+.disp{font-family:'Bricolage Grotesque',Inter,sans-serif;letter-spacing:-0.02em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.narrow{max-width:760px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease, box-shadow .2s ease, background .2s ease}
+.btn-q{background:#0E4F68;color:#fff}
+.btn-q:hover{color:#fff;background:#0A3F56;transform:translateY(-2px);box-shadow:0 10px 24px rgba(10,63,86,.25)}
+.btn-wa{background:#17694F;color:#fff}
+.btn-wa:hover{color:#fff;background:#11583F;transform:translateY(-2px);box-shadow:0 10px 24px rgba(23,105,79,.25)}
+.block{min-width:0;background:#fff;border:1px solid #E2EDF2;border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:28px}
+.num{flex:none;width:40px;height:40px;border-radius:50%;background:#0E4F68;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.field{display:flex;flex-direction:column;gap:8px}
+.lbl{font-weight:600;font-size:16px;color:#132A35}
+.hint{font-size:14px;color:#51646E;margin-top:-4px}
+.req{color:#12698A}
+.inp{width:100%;min-height:50px;padding:12px 16px;border-radius:14px;border:1.5px solid #CFE3EC;background:#F7FBFC;font:inherit;font-size:16px;color:#132A35;transition:border-color .2s ease, background .2s ease, box-shadow .2s ease}
+.inp:focus{outline:none;border-color:#12698A;background:#fff;box-shadow:0 0 0 4px rgba(18,105,138,.12)}
+textarea.inp{min-height:120px;resize:vertical;line-height:1.55}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid #CFE3EC;background:#fff;font-size:15px;font-weight:500;color:#132A35;cursor:pointer;transition:border-color .2s ease, background .2s ease}
+.opt:hover{border-color:#1A7A9E}
+.opt:has(input:checked){border-color:#12698A;background:#EAF3F7;color:#0E4F68;font-weight:600}
+.opt input{accent-color:#12698A;width:18px;height:18px;margin:0}
+.consent{display:flex;gap:14px;align-items:flex-start;padding:20px 22px;border-radius:18px;background:#EAF3F7;font-size:15px;color:#3F535E;cursor:pointer}
+.consent input{accent-color:#12698A;width:20px;height:20px;margin:2px 0 0;flex:none}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.pop{animation:pop .6s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion: reduce){.rv,.pop{animation:none !important}}
+@media (max-width: 640px){
+.narrow,.wrap{padding:0 20px}
+.row2{grid-template-columns:minmax(0,1fr)}
+.block{padding:24px}
+}
+</style>
+
+</head>
+<body>
+
+<div style="background: #F7FBFC; color: #132A35; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100%">
+
+<!-- topo -->
+<header style="background: rgba(255,255,255,.92); border-bottom: 1px solid #E6F0F4">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 72px; flex-wrap: wrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #132A35">
+<img src="assets/logo.png" alt="" aria-hidden="true" style="height: 44px; width: auto; display: block">
+<span style="display: flex; flex-direction: column; line-height: 1.2"><span class="disp" style="font-weight: 700; font-size: 17px">Juliana Coelho Salles</span><span style="font-size: 13px; color: #51646E">Psicóloga · CRP 07/41318</span></span>
+</a>
+<a href="index.html" style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; text-decoration: none; min-height: 44px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+Voltar ao site
+</a>
+</div>
+</header>
+
+<!-- introdução -->
+<section style="position: relative; overflow: hidden; padding: 72px 0 56px; background: linear-gradient(180deg, #FFFFFF 0%, #EDF5F8 100%)">
+<div aria-hidden="true" style="position: absolute; top: -200px; right: -160px; width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(circle, rgba(26,122,158,.14) 0%, rgba(26,122,158,0) 70%)"></div>
+<div class="narrow pop" style="position: relative; display: flex; flex-direction: column; gap: 20px">
+
+<h1 class="disp" style="margin: 0; font-size: clamp(38px, 5vw, 58px); line-height: 1.05; font-weight: 800">Vamos nos conhecer?</h1>
+<p style="margin: 0; font-size: 18px; color: #3F535E">Me chamo Juliana, sou Psicóloga formada pela Universidade Federal do Rio Grande e Pós-graduada em Teoria e Técnica Psicanalítica pelo Instituto Espe. Realizo atendimentos voltados ao público adulto nas modalidades on-line para brasileiros em qualquer localidade e presencialmente em <strong>Caxias do Sul (RS)</strong>.</p>
+<p style="margin: 0; font-size: 18px; color: #3F535E">Esse formulário foi criado com o intuito de facilitar nossa comunicação em relação ao início das sessões de psicoterapia para que eu possa entender como te ajudo a encaixar em seu contexto de vida o compromisso com sua saúde mental.</p>
+<p style="margin: 0; font-size: 18px; color: #3F535E">Uma observação importante de esclarecer é que, desde já, você está protegido pelo Artigo 9° do Código de Ética Profissional do Conselho Federal de Psicologia que dispõe sobre o respeito ao sigilo de informações aos quais o profissional possa ter contato, mesmo na condição de ainda não ser paciente. Sinta-se seguro para responder</p>
+<p style="margin: 0; font-size: 18px; color: #3F535E">Aguardo tua resposta, abraço!</p>
+<div style="display: flex; gap: 24px; flex-wrap: wrap; font-size: 15px; color: #51646E">
+
+
+</div>
+<p style="margin: 8px 0 0; padding: 16px 20px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E2EDF2; font-size: 15px; color: #3F535E">Este questionário não é um canal de urgência. Em caso de crise, ligue 188 (CVV, 24h e gratuito) ou 192 (SAMU).</p>
+</div>
+</section>
+
+<!-- formulário -->
+<section style="padding: 48px 0 112px">
+<div class="narrow">
+
+<form id="questionario" style="display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 15px; color: #51646E">Os campos com <span class="req">*</span> são obrigatórios.</p>
+
+<!-- 1 -->
+<fieldset class="block rv" style="margin: 0">
+<div style="display: flex; align-items: center; gap: 16px">
+<span class="num disp">1</span>
+<h2 class="disp" style="margin: 0; font-size: 26px; font-weight: 700">Sobre você</h2>
+</div>
+<div class="field">
+<label class="lbl" for="q-nome">Seu nome completo <span class="req">*</span></label>
+<input class="inp" id="q-nome" name="nome" type="text" autocomplete="name" required="" >
+</div>
+<div class="row2">
+<div class="field">
+<label class="lbl" for="q-nasc">Data de nascimento <span class="req">*</span></label>
+<input class="inp" id="q-nasc" name="nascimento" type="date" autocomplete="bday" required="">
+</div>
+<div class="field">
+<label class="lbl" for="q-genero">Gênero</label>
+<input class="inp" id="q-genero" name="genero" type="text">
+</div>
+</div>
+<div class="row2">
+<div class="field">
+<label class="lbl" for="q-wpp">WhatsApp <span class="req">*</span></label>
+<input class="inp" id="q-wpp" name="whatsapp" type="tel" autocomplete="tel" placeholder="(54) 90000-0000" required="">
+</div>
+<div class="field">
+<label class="lbl" for="q-email">E-mail</label>
+<input class="inp" id="q-email" name="email" type="email" autocomplete="email">
+
+</div>
+</div>
+</fieldset>
+
+<!-- 2 -->
+<fieldset class="block rv" style="margin: 0">
+<div style="display: flex; align-items: center; gap: 16px">
+<span class="num disp">2</span>
+<h2 class="disp" style="margin: 0; font-size: 26px; font-weight: 700">Sobre o atendimento</h2>
+</div>
+<div class="field" role="radiogroup" aria-labelledby="q-formato-l">
+<span class="lbl" id="q-formato-l">Qual formato você prefere?</span>
+<div class="opts">
+<label class="opt"><input type="radio" name="formato" value="presencial">Presencial, em Caxias do Sul</label>
+<label class="opt"><input type="radio" name="formato" value="online">Online</label>
+<label class="opt"><input type="radio" name="formato" value="tanto-faz">Tanto faz</label>
+</div>
+</div>
+<div class="field">
+<label class="lbl" for="q-horarios">Qual a sua disponibilidade de horários? <span class="req">*</span></label>
+
+<textarea class="inp" id="q-horarios" name="horarios" required="" style="min-height: 96px"></textarea>
+</div>
+</fieldset>
+
+<!-- 3 -->
+<fieldset class="block rv" style="margin: 0">
+<div style="display: flex; align-items: center; gap: 16px">
+<span class="num disp">3</span>
+<h2 class="disp" style="margin: 0; font-size: 26px; font-weight: 700">Sobre a terapia</h2>
+</div>
+<div class="field">
+<label class="lbl" for="q-motivo">O que te levou a buscar a psicoterapia?</label>
+
+<textarea class="inp" id="q-motivo" name="motivo"></textarea>
+</div>
+<div class="field">
+<label class="lbl" for="q-espera">O que você espera dos atendimentos?</label>
+<textarea class="inp" id="q-espera" name="expectativa"></textarea>
+</div>
+</fieldset>
+
+<!-- 4 -->
+<fieldset class="block rv" style="margin: 0">
+<div style="display: flex; align-items: center; gap: 16px">
+<span class="num disp">4</span>
+<h2 class="disp" style="margin: 0; font-size: 26px; font-weight: 700">Para finalizar</h2>
+</div>
+<div class="field">
+<label class="lbl" for="q-duvida">Ficou com alguma dúvida?</label>
+
+<textarea class="inp" id="q-duvida" name="duvida" style="min-height: 96px"></textarea>
+</div>
+<label class="consent">
+<input type="checkbox" name="consentimento" required="">
+<span>Autorizo que a psicóloga Juliana Coelho Salles use estas respostas exclusivamente para avaliar o início do meu atendimento, sob sigilo profissional. <span class="req">*</span></span>
+</label>
+</fieldset>
+
+<div class="rv" style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding-top: 8px">
+<button class="btn btn-q" type="submit" style="min-height: 58px; padding: 0 40px; font-size: 17px">
+Enviar respostas
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+</button>
+<span style="font-size: 14px; color: #51646E">Depois de enviar, é só aguardar ser chamado no WhatsApp.</span>
+</div>
+
+</form>
+
+<!-- confirmação -->
+<div id="enviado" class="block pop" hidden style="align-items: center; text-align: center; padding: 56px 40px; gap: 20px">
+<span style="width: 72px; height: 72px; border-radius: 50%; background: #E7F3EE; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#17694F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></span>
+<h2 class="disp" style="margin: 0; font-size: 34px; font-weight: 800">Respostas enviadas</h2>
+<p style="margin: 0; max-width: 520px; color: #3F535E">Obrigada por compartilhar um pouco da sua história. Agora é só me mandar uma mensagem no WhatsApp confirmando o envio, e eu te dou um retorno sobre como podemos começar.</p>
+<a class="btn btn-wa" id="avisar-whatsapp" href="https://wa.me/5554981286978" target="_blank" rel="noopener" style="min-height: 58px; padding: 0 34px; font-size: 17px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+Avisar no WhatsApp
+</a>
+<span style="font-size: 14px; color: #51646E">A mensagem já vai pronta, é só enviar.</span>
+<a href="index.html" style="font-size: 15px; font-weight: 600; margin-top: 8px">Voltar ao site</a>
+</div>
+
+</div>
+</section>
+
+</div>
+<script>
+// Envio do questionário.
+// TODO: enviar os dados para onde forem guardados (Google Forms, backend próprio etc.).
+document.getElementById('questionario').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var form = e.target;
+  var dados = Object.fromEntries(new FormData(form).entries());
+  // fetch('/api/questionario', { method: 'POST', body: JSON.stringify(dados), headers: { 'Content-Type': 'application/json' } });
+
+  var nome = (dados.nome || '').trim();
+  var msg = 'Oi, Juliana! Acabei de responder o questionário do site.' + (nome ? ' Sou ' + nome + '.' : '');
+  document.getElementById('avisar-whatsapp').href = 'https://wa.me/5554981286978?text=' + encodeURIComponent(msg);
+  form.hidden = true;
+  document.getElementById('enviado').hidden = false;
+  document.getElementById('enviado').scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+</script>
+</body>
+</html>
